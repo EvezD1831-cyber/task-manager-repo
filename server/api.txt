@@ -1,0 +1,7 @@
+GET http://localhost:5000/tasks → fetch all tasks
+
+POST http://localhost:5000/tasks → create a task
+
+PUT http://localhost:5000/tasks/:id → update a task
+
+DELETE http://localhost:5000/tasks/:id → delete a task
